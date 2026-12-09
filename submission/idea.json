@@ -1,0 +1,12 @@
+{
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "hypothesis": "v0 chỉ sửa đúng ca được báo trong test công khai và bỏ qua ràng buộc biên ghi trong issue. Prompt v0 có gợi ý riêng cho paginate, parse_ts, money, names, merge config nhưng không có cho chunk (từ chối đầu vào rỗng, size <= 0), dedupe (giữ thứ tự xuất hiện đầu tiên) và moving_average (từ chối window không hợp lệ). Bằng chứng dev: 9 bài của ba họ này đều qua visible nhưng trượt evaluator với tag edge_empty, edge_order, edge_window.",
+  "lesson": "When splitting items into batches, reject empty input and a nonpositive size. When deduplicating, keep the first occurrence of each item in encounter order instead of sorting. For rolling means, reject a nonpositive window and a window longer than the input, including empty input.",
+  "predicted_delta_pp": 12,
+  "predicted_token_change_pct": 11,
+  "target_cluster": "chunk:edge_empty"
+}
