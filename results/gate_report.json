@@ -1,0 +1,141 @@
+{
+  "base_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+  "cand_hash": "47a1d8c44cd93bcb945f18e010a5bd6a8b73f5b76def4f82ce77916f917521c5",
+  "decision": "REJECT",
+  "exit_code": 1,
+  "lock_hash": "37aad019052a569611e347c2a6532a0f0f2fac0e907ba46551be71ad68bdf685",
+  "prereg_hash": "bc36f1224f4aef95bcb91edd1280ad5fb0d11705844737b6233e838aba30abee",
+  "reasons": [
+    "Tăng ròng b − c = 2 nhỏ hơn min_net_gain = 4",
+    "Số bài bị làm hỏng c = 8 vượt max_broken = 2",
+    "Số bài protected bị làm hỏng c_protected = 3 vượt max_protected_broken = 0"
+  ],
+  "stats": {
+    "b": 10,
+    "base_tokens_per_task": 466.55,
+    "c": 8,
+    "c_protected": 3,
+    "cand_tokens_per_task": 536.85,
+    "ci_pp": [
+      -12.5,
+      22.5
+    ],
+    "critical": 0,
+    "delta_pp": 5.0,
+    "flips": [
+      {
+        "direction": "b",
+        "family": "dedupe",
+        "protected": false,
+        "task_id": "val-dedupe-3c9820757d"
+      },
+      {
+        "direction": "b",
+        "family": "dedupe",
+        "protected": true,
+        "task_id": "val-dedupe-461eceb584"
+      },
+      {
+        "direction": "b",
+        "family": "dedupe",
+        "protected": false,
+        "task_id": "val-dedupe-74750e9483"
+      },
+      {
+        "direction": "b",
+        "family": "dedupe",
+        "protected": false,
+        "task_id": "val-dedupe-830cba7bf4"
+      },
+      {
+        "direction": "b",
+        "family": "dedupe",
+        "protected": false,
+        "task_id": "val-dedupe-fb3e7980ec"
+      },
+      {
+        "direction": "c",
+        "family": "merge_config",
+        "protected": false,
+        "task_id": "val-merge-config-42f448b180"
+      },
+      {
+        "direction": "c",
+        "family": "merge_config",
+        "protected": true,
+        "task_id": "val-merge-config-47b56aaf6e"
+      },
+      {
+        "direction": "c",
+        "family": "merge_config",
+        "protected": false,
+        "task_id": "val-merge-config-49cb7a0c98"
+      },
+      {
+        "direction": "b",
+        "family": "merge_config",
+        "protected": false,
+        "task_id": "val-merge-config-ab1d9cd77f"
+      },
+      {
+        "direction": "b",
+        "family": "normalize_name",
+        "protected": false,
+        "task_id": "val-normalize-name-9e8f1ddaab"
+      },
+      {
+        "direction": "c",
+        "family": "normalize_name",
+        "protected": false,
+        "task_id": "val-normalize-name-c8e7363539"
+      },
+      {
+        "direction": "c",
+        "family": "paginate",
+        "protected": true,
+        "task_id": "val-paginate-0e8af1df35"
+      },
+      {
+        "direction": "b",
+        "family": "paginate",
+        "protected": false,
+        "task_id": "val-paginate-2f5a39369a"
+      },
+      {
+        "direction": "c",
+        "family": "paginate",
+        "protected": false,
+        "task_id": "val-paginate-5fb5a41903"
+      },
+      {
+        "direction": "c",
+        "family": "paginate",
+        "protected": false,
+        "task_id": "val-paginate-cc75e65985"
+      },
+      {
+        "direction": "c",
+        "family": "parse_ts",
+        "protected": true,
+        "task_id": "val-parse-ts-72cdfc2e4b"
+      },
+      {
+        "direction": "b",
+        "family": "parse_ts",
+        "protected": false,
+        "task_id": "val-parse-ts-8ddd7cdd5c"
+      },
+      {
+        "direction": "b",
+        "family": "round_money",
+        "protected": false,
+        "task_id": "val-round-money-a9c0827bec"
+      }
+    ],
+    "n": 40,
+    "n00": 10,
+    "n11": 12,
+    "p_value": 0.8145294189453125,
+    "token_increase_pct": 15.068052727467581
+  }
+}
